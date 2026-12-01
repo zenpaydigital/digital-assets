@@ -5,7 +5,7 @@ description: Padrões para vídeos da ZenPay em redes sociais (reels, shorts, Ti
 
 # ZenPay — Vídeos
 
-Siga primeiro `zenpay-brand` e `brand/tokens.json`.
+Siga primeiro `zenpay-brand`, `brand/tokens.json` e, para voz, serviços e Bolepix, `skills/zenpay-social/references/conteudo.md`. Reaproveite o visual dos templates de `zenpay-social` (degradê, cards, tipografia).
 
 ## Especificações
 - Vertical 1080×1920 (reels/shorts/stories) · Horizontal 1920×1080 · 30 fps · MP4 H.264, áudio AAC.

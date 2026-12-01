@@ -16,5 +16,5 @@
   {"path":"assets/logos/zenpay/zenpay-wordmark-blue-140x44.png","sha256":"76d3b22f6ee58f8cdf9ce0950ee32c8b4db1262ad3b61ea729fcb63e06c2b62c"},
   {"path":"assets/logos/zenpay/zenpay-wordmark-white-140x44.png","sha256":"3ba37a9bbe76ce5992e9f1829f80b16b6204f7948cddd8c233ab29f5f00a03d7"},
   {"path":"assets/voices/voices.json","sha256":"8866e8ae9f57ed7f222001e7991285865a93577f7f1b92186b23b43a836e1685"},
-  {"path":"brand/tokens.json","sha256":"a2105fec9f050dc9fa37c79ebd108707a24d081c43a057a6f26b21a7fa07b643"}
+  {"path":"brand/tokens.json","sha256":"094bf4e2663d843423ced0c312409038611267f3307016120f8ef5cfaed5e12b"}
 ] }

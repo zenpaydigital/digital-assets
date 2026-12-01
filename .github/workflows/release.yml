@@ -1,0 +1,20 @@
+name: Release das skills
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gera um .zip por skill (para Customize > Skills no Claude web/desktop)
+        run: |
+          cd skills
+          for d in */; do n="${d%/}"; zip -r "../$n.zip" "$n" -x "*/node_modules/*" "*/.DS_Store"; done
+      - name: Publica na página Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          files: "*.zip"
+          generate_release_notes: true

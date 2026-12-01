@@ -1,21 +1,22 @@
 ---
 name: zenpay-brand
-description: Identidade visual da ZenPay — logo, paleta de cores, tipografia, tom de voz e uso de recursos. Use sempre que criar qualquer peça, documento, site ou apresentação para a ZenPay, ou quando mencionarem marca, logo, cores ou fontes da ZenPay.
+description: Identidade visual e de voz da ZenPay (e do produto AutoZen) — logos, paleta, tipografia, tom de voz e recursos. Use sempre que criar qualquer peça, documento, site ou apresentação da ZenPay/AutoZen, ou quando mencionarem marca, logo, cores ou fontes.
 ---
 
-# ZenPay — Identidade Visual
+# ZenPay — Identidade
 
 ## Antes de começar
-1. Verifique se os recursos estão instalados: `ls ~/.zenpay-assets` (ou `./assets`). Se não, ofereça rodar `install.sh` do repositório `zenpaydigital/digital-assets`.
-2. Leia `brand/tokens.json` (ou `~/.zenpay-assets/brand/tokens.json`). **É a fonte de verdade**; nunca invente valores.
-3. Se algum valor estiver como `TODO`, avise o usuário em vez de adivinhar.
+1. Verifique se os recursos estão disponíveis: `./assets` no repositório ou `~/.zenpay-assets`. Se não, ofereça rodar o `install.sh` de `zenpaydigital/digital-assets`.
+2. Leia `brand/tokens.json` — **fonte de verdade** (cores, fontes, espaçamentos, raios, formatos, logos). Nunca invente valores.
+3. Detalhes de marca e voz: `skills/zenpay-social/references/marca.md` e `conteudo.md`.
 
-## Regras
-- **Logo**: use apenas os arquivos de `assets/logos/` (ZenPay em `zenpay/`, produto AutoZen em `autozen/`; ver `assets/logos/README.md`). Não distorça, recolora ou aplique efeitos. Use o logo AutoZen só em peças do produto. Respeite área de respeito e tamanho mínimo dos tokens.
-- **Cores**: use somente a paleta dos tokens; garanta contraste mínimo WCAG AA (4.5:1 para texto).
-- **Tipografia**: fontes de `assets/fonts/`; instale/registre antes de renderizar. Heading e body conforme tokens.
-- **Tom de voz**: conforme `tone_of_voice`; idioma padrão pt-BR.
-- **Imagens**: prefira as de `assets/images/`; imagens geradas devem seguir a paleta.
+## Regras essenciais
+- **Logo ZenPay**: `assets/logos/zenpay/`. Wordmark no topo à esquerda; sem recolorir, esticar, recortar ou sombra; mínimo 160px de largura. Fundo escuro → wordmark branco; fundo claro → wordmark azul ou logo horizontal.
+- **Logo AutoZen** (`assets/logos/autozen/`): só em peças do produto AutoZen, nunca misturado como se fosse a marca ZenPay.
+- **Cores**: azul `#0071bc` domina; acento âmbar `#dca11d`; fundo claro `#f4faff`. Contraste mínimo WCAG AA. `grey-500` só sobre fundo escuro.
+- **Fontes**: Roboto Slab (títulos), Nunito Sans (texto), JetBrains Mono (código).
+- **Voz**: direta e confiante, pt-BR, caixa de frase, sem emoji na arte, sem números/prazos não confirmados. A ZenPay **não é banco**.
 
-## Checklist final
-- [ ] Logo correto e legível · [ ] Só cores da paleta · [ ] Fontes corretas · [ ] Texto sem erros e no tom da marca
+## Qual skill usar
+- Posts, carrosséis, stories → `zenpay-social`
+- Vídeos, reels, locução → `zenpay-social-video`
