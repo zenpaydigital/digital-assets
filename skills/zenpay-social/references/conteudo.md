@@ -21,17 +21,30 @@
 
 ## Bolepix: produto principal
 
-- O que é: uma única cobrança com linha digitável de boleto registrado **e** QR Code Pix. O cliente escolhe como pagar; para o sistema de quem cobra, é uma cobrança só.
-- Conteúdo deve destacar o Bolepix e explicar as vantagens para quem usa as APIs da ZenPay:
-  - Emissão pela API
-  - Webhook em cada evento, para conciliar sem planilha
-  - Sandbox (ambiente de testes) e SDKs (bibliotecas prontas para programar a integração)
-- **Confirmar com a equipe antes de publicar:**
-  - Se o Bolepix é emitido em uma única requisição pelo mesmo endpoint de cobrança.
-  - Se o Pix pago pelo QR do Bolepix liquida em D+0 (o site cita D+0 para Pix em geral).
-  - O nome do campo na API (`"method": "bolepix"` nos modelos é ilustrativo).
+Produto confirmado. Segue o modelo de mercado já adotado por outras infraestruturas de pagamento (boleto registrado com QR Code Pix dinâmico vinculado ao mesmo título). **Use só a ideia; escreva sempre com palavras próprias da ZenPay, nunca reaproveite texto de concorrentes nem cite nomes deles.**
 
-> Para temas e mensagens vindos das páginas do site (Soluções, Régua com IA, Taxas, AutoZen, Blog), veja `conteudo-site.md`. Onde divergirem, o site publicado prevalece, exceto o Bolepix (ver aviso lá).
+### O que é
+- Uma única cobrança que nasce com **linha digitável de boleto registrado e QR Code Pix**. Quem paga escolhe o meio; para quem cobra, é um título só, com um único status.
+- Vencimento, valor, multa, juros e desconto são os mesmos nos dois meios.
+
+### Como funciona (ideia para explicar em posts)
+1. O sistema do cliente cria a cobrança pela API da ZenPay.
+2. A resposta traz o boleto (PDF e linha digitável) e o QR Code Pix na mesma cobrança.
+3. O pagador escolhe: Pix pelo QR (quitação na hora) ou boleto pelo app do banco ou lotérica.
+4. Pago por um meio, o título é baixado e o outro deixa de valer: sem pagamento em dobro.
+5. A ZenPay avisa o sistema por webhook e a conciliação acontece sozinha.
+
+### Vantagens para destacar
+- **Para quem cobra**: mais chances de receber no prazo (o pagador tem duas opções no mesmo documento), dinheiro do Pix disponível no mesmo dia, baixa automática, menos conciliação manual.
+- **Para quem integra**: uma chamada de API, um status, um webhook por evento, sandbox e SDKs.
+- **Para quem paga**: liberdade de escolher o meio, sem precisar pedir outra forma de pagamento.
+
+### Cuidados nas peças
+- Não use números de redução de inadimplência ou de conversão sem dado próprio confirmado pela equipe.
+- Prazo de liquidação: Pix no mesmo dia (D+0); boleto conforme compensação (D+1), como no site.
+- Nome de campo na API (`"method": "bolepix"`) é ilustrativo: sempre marcar "Exemplo ilustrativo".
+
+> Para temas e mensagens vindos das páginas do site (Soluções, Régua com IA, Taxas, AutoZen, Blog), veja `conteudo-site.md`. Onde divergirem, o site publicado prevalece. O Bolepix é produto confirmado, ainda sem página no site.
 
 ## Voz
 
@@ -53,7 +66,9 @@
 
 ## Ideias de temas
 
-- Bolepix: o que é, como funciona, por que reduz inadimplência de quem só aceita boleto (sem número sem confirmação).
+- Bolepix: o que é, como funciona, por que ajuda quem hoje só oferece boleto (sem número sem confirmação).
+- "Pagou por Pix, o boleto ainda vale?" (Não: o título é um só e é baixado no primeiro pagamento.)
+- Bolepix na prática: do `POST` da cobrança ao webhook de pagamento.
 - "Preciso reescrever meu sistema para aceitar Pix?" (Não.)
 - Webhook explicado em um post.
 - Boleto x Pix x Bolepix: quando usar cada um.

@@ -73,7 +73,7 @@ node render.mjs ../out ../templates/post-duvida.html
 4. **Não** adicione dados internos: contratos, tabelas de preço, dados de clientes, relatórios ou credenciais. Este repositório é público.
 
 ### Pendências
-- **Bolepix**: não aparece no site; confirmar produto e afirmações (`skills/zenpay-social/references/conteudo.md`) antes de publicar os carrosséis.
+- **Bolepix**: produto confirmado; falta página dedicada no site para apontar as chamadas dos posts.
 - Vozes oficiais (`assets/voices/voices.json`), padrão de hashtags e trilhas de áudio (`assets/audio/`).
 - Wordmark ZenPay horizontal em SVG e versões grandes com fundo transparente (exportar de `assets/logos/source/zenpay-logo.ai`).
 - Os logos ZenPay também ficam em `skills/zenpay-social/assets/logos/` de propósito, para o `.zip` da skill ser autossuficiente.

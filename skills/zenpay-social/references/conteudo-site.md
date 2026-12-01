@@ -47,6 +47,6 @@ Detalhes técnicos úteis (do guia de integração): autenticação por API Key,
 
 - **Números do site são pontos de partida, não fatos para reuso**: "reduza inadimplência em 40%", "34% em três meses", contadores de cobranças/empresas/uptime e dados de mercado (ex.: PMEs inadimplentes) precisam de confirmação e fonte da equipe.
 - **Depoimentos do site** (nomes, cargos, empresas) não devem virar prova social em posts sem confirmação de que são reais e autorizados.
-- **Bolepix não aparece no site.** Se for tema de post, confirmar o produto e as afirmações com a equipe (ver `conteudo.md`).
+- **Bolepix** é produto confirmado, mas ainda não tem página no site: use `conteudo.md` como referência e direcione a chamada para `zenpay.com.br` ou "fale com o time".
 - Prazos de liquidação (D+0/D+1) e regras do Pix dependem do caso; cite com cautela e como "conforme o site".
 - Dados de clientes, contratos e tabelas internas **nunca** entram em posts.
