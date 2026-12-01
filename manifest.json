@@ -1,0 +1,20 @@
+{ "files": [
+  {"path":"assets/fonts/RobotoSlab/LICENSE.txt","sha256":"3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"},
+  {"path":"assets/fonts/RobotoSlab/RobotoSlab-Bold.ttf","sha256":"5c0832ac8f7a549ac4d327bed799ab659691c91fc962680a7915d81c6328eed9"},
+  {"path":"assets/fonts/RobotoSlab/RobotoSlab-Medium.ttf","sha256":"998aa1009248ee34e394cce9d43adaeba2d81e1cd00375f36f8b257440da1bf9"},
+  {"path":"assets/fonts/RobotoSlab/RobotoSlab-Regular.ttf","sha256":"919f37a6657c45e8301e901f4773700cc6d413236eda44fc6fc5ff32ba5287b9"},
+  {"path":"assets/fonts/RobotoSlab/RobotoSlab-SemiBold.ttf","sha256":"1452afa2174bd07ba3b06bfb4e0fb2f61f3f612273f7245c056725a8510967d8"},
+  {"path":"assets/fonts/RobotoSlab/RobotoSlab-VariableFont_wght.ttf","sha256":"5e7a00da1e566a23c8c9b6b495fe8dbfb4a4b5df8cd2c2dadfd0a968ba9f262b"},
+  {"path":"assets/logos/autozen/autozen-logo.png","sha256":"0ebf11f5a2598dc246978dc98fa5b6a8cf49a185a4dad2904061db33880dcdcc"},
+  {"path":"assets/logos/autozen/autozen-logo.svg","sha256":"2d27d4f5c9ac9fd45598b5666ae2480d53a48cc262901c2d50cb61b54e73ebe2"},
+  {"path":"assets/logos/autozen/autozen-symbol.png","sha256":"78d7a4559545a2123c901cbd2c6c201c15c76083ad2d4db1401df828fcb65a28"},
+  {"path":"assets/logos/source/autozen-logo.ai","sha256":"e0220cdd43f65ec435f2b549364944026323c4f0d74948f05c6f472dea1288a7"},
+  {"path":"assets/logos/source/zenpay-logo.ai","sha256":"0f934b7565e030f0003da1f2437ec70d39663a644f0ee4d3807a5ecb3c70c1d1"},
+  {"path":"assets/logos/zenpay/zenpay-logo-horizontal.png","sha256":"3563608396a05c64106cdbab3a8daf78299456be5b2b4f63a9f342ceb77bc064"},
+  {"path":"assets/logos/zenpay/zenpay-symbol-500.png","sha256":"caaa714aa55921cad1200ec8f56fdab3ea14c19736716a2536ff058a04f7f47e"},
+  {"path":"assets/logos/zenpay/zenpay-symbol.svg","sha256":"ccf708400d280d88915ef662ec860d2ace65b7664b70d281b014500774e860c8"},
+  {"path":"assets/logos/zenpay/zenpay-wordmark-blue-140x44.png","sha256":"76d3b22f6ee58f8cdf9ce0950ee32c8b4db1262ad3b61ea729fcb63e06c2b62c"},
+  {"path":"assets/logos/zenpay/zenpay-wordmark-white-140x44.png","sha256":"3ba37a9bbe76ce5992e9f1829f80b16b6204f7948cddd8c233ab29f5f00a03d7"},
+  {"path":"assets/voices/voices.json","sha256":"8866e8ae9f57ed7f222001e7991285865a93577f7f1b92186b23b43a836e1685"},
+  {"path":"brand/tokens.json","sha256":"a2105fec9f050dc9fa37c79ebd108707a24d081c43a057a6f26b21a7fa07b643"}
+] }

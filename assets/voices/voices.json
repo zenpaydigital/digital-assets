@@ -1,0 +1,1 @@
+{ "_note": "Registre aqui as vozes oficiais (ElevenLabs voice_id, idioma, uso).", "voices": [ { "name": "TODO", "provider": "elevenlabs", "voice_id": "TODO", "language": "pt-BR", "use": "Locução institucional" } ] }

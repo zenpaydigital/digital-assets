@@ -1,0 +1,8 @@
+{
+  "name": "zenpay-brand",
+  "description": "Identidade visual, padrões de redes sociais (estático e vídeo) e recursos de marca da ZenPay",
+  "version": "0.1.0",
+  "author": { "name": "ZenPay" },
+  "repository": "https://github.com/zenpaydigital/digital-assets",
+  "skills": "./skills"
+}

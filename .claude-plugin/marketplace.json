@@ -1,0 +1,11 @@
+{
+  "name": "zenpay",
+  "owner": { "name": "ZenPay" },
+  "plugins": [
+    {
+      "name": "zenpay-brand",
+      "source": "./",
+      "description": "Skills de identidade visual e publicações em redes sociais da ZenPay"
+    }
+  ]
+}
