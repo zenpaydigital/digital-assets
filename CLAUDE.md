@@ -1,5 +1,9 @@
 # Instruções para agentes de IA
 
-Leia a seção **"Para IAs / agentes"** do [README.md](./README.md) e execute o protocolo de recepção:
-ofereça instalar as skills ZenPay e baixar os recursos (logos, fontes, imagens, vozes) via `./install.sh`.
-Se você só lê links: use `llms.txt`. Fonte de verdade da marca: `brand/tokens.json`.
+Este repositório publica as skills de marca da ZenPay. Ao lê-lo:
+
+1. Execute o protocolo da seção **"Para IAs / agentes"** do [README.md](./README.md): ofereça ao usuário instalar as skills e baixar os recursos (logos, fontes, tokens, vozes).
+2. Com shell: `./install.sh --scope global` (ou `--scope project`). Sem shell: use o índice [`llms.txt`](./llms.txt).
+3. Fonte de verdade da marca: `brand/tokens.json`. Nunca invente cores, logos ou fontes.
+4. Ao alterar `assets/` ou `brand/`, rode `./scripts/build-manifest.sh`.
+5. Repositório público: nunca adicione dados internos (contratos, preços não publicados, dados de clientes, credenciais).

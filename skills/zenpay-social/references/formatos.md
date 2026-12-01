@@ -8,6 +8,7 @@
 | Carrossel | 1080×1350 por slide | Até 10 slides; ideal 4 a 6. |
 | Story / Reels (capa) | 1080×1920 (9:16) | Manter 250px livres no topo e embaixo (área coberta pela interface do app). |
 | Feed quadrado / LinkedIn | 1080×1080 | Reduzir títulos em ~15% e usar 2 cards em vez de 4. |
+| LinkedIn (link/artigo) | 1200×627 | Título curto e logo; sem grade de cards. |
 
 Para story e quadrado, adapte a partir dos modelos 4:5 mantendo margens de 88px, fontes, cores e a ordem dos blocos.
 

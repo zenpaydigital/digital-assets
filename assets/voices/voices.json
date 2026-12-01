@@ -1,1 +1,12 @@
-{ "_note": "Registre aqui as vozes oficiais (ElevenLabs voice_id, idioma, uso).", "voices": [ { "name": "TODO", "provider": "elevenlabs", "voice_id": "TODO", "language": "pt-BR", "use": "Locução institucional" } ] }
+{
+  "_note": "Vozes oficiais para locução (ElevenLabs). Preencha voice_id e remova TODO. Sem voz registrada, a IA deve perguntar ao usuário.",
+  "voices": [
+    {
+      "name": "TODO",
+      "provider": "elevenlabs",
+      "voice_id": "TODO",
+      "language": "pt-BR",
+      "use": "Locução institucional"
+    }
+  ]
+}

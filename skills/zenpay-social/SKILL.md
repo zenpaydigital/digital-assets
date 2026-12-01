@@ -27,8 +27,13 @@ Valores exatos (hex, tamanhos de fonte, raios) estão em `assets/tokens.json`.
    - `post-duvida.html`: fundo azul, pergunta como título e resposta que começa por "Sim" ou "Não".
    - `carrossel-bolepix-*.html`: carrossel de 4 slides (capa, como funciona, vantagens, chamada). Use como referência de ritmo para qualquer carrossel.
 3. **Copie o modelo e troque só o conteúdo.** Mantenha estrutura, margens, fontes e cores. Cada slide é um arquivo HTML de 1080×1350 px.
-4. **Escreva o texto** seguindo a voz de `references/conteudo.md`. Sem emoji na arte. Sem número, prazo ou prova social que a equipe não tenha confirmado.
-5. **Gere as imagens.** Se houver ambiente de código, rode `scripts/render.mjs` (instruções no próprio arquivo) para exportar PNG. Se não houver, entregue o HTML e diga que precisa ser exportado.
+4. **Escreva o texto** seguindo a voz de `references/conteudo.md` e as mensagens do site em `references/conteudo-site.md`. Sem emoji na arte. Sem número, prazo ou prova social que a equipe não tenha confirmado.
+5. **Gere as imagens.** Salve os HTML novos em `templates/` (ou outra pasta irmã de `assets/`, para o caminho da logo funcionar). Se houver ambiente de código:
+   ```bash
+   cd scripts && npm install && npx playwright install chromium   # uma vez
+   node scripts/render.mjs out templates/meu-post-1.html templates/meu-post-2.html
+   ```
+   Se não houver, entregue o HTML e diga que precisa ser exportado.
 6. **Confira cada PNG** abrindo a imagem: fontes carregadas (Roboto Slab nos títulos, não uma serifa genérica), texto sem cortar, logo nítida, contraste correto.
 7. **Escreva a legenda** quando for post de feed: gancho na primeira linha, 3 a 5 linhas de corpo, chamada para zenpay.com.br e até 8 hashtags.
 8. **Entregue** as imagens na ordem de postagem (`nome-1.png`, `nome-2.png`...) e a legenda em bloco de código. Liste no fim tudo o que precisa ser confirmado pela equipe antes de publicar.
@@ -41,3 +46,5 @@ Valores exatos (hex, tamanhos de fonte, raios) estão em `assets/tokens.json`.
 - Trecho de API ou código é sempre marcado "Exemplo ilustrativo".
 - Perfil do Instagram: `@zenpay.digital`. "Link na bio" é texto literal de chamada, não placeholder.
 - Português do Brasil, frases em caixa de frase (só a primeira letra maiúscula).
+- Peças do produto **AutoZen** usam o logo AutoZen (skill `zenpay-brand`, `assets/logos/autozen/`), não o wordmark ZenPay.
+- Nunca use dados de clientes, contratos, preços não publicados ou depoimentos não confirmados.

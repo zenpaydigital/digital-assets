@@ -5,7 +5,8 @@
     {
       "name": "zenpay-brand",
       "source": "./",
-      "description": "Skills de identidade visual e publicações em redes sociais da ZenPay"
+      "description": "Skills de identidade visual e publicações em redes sociais da ZenPay",
+      "version": "1.0.0"
     }
   ]
 }

@@ -50,7 +50,7 @@ Todas são Google Fonts gratuitas.
 
 ## Logo
 
-- `assets/logos/zenpay-wordmark.png` (500×200): Z estilizado + nome, fundo azul embutido. Topo dos posts em 200×80px. Nunca menor que 160px de largura.
+- `assets/logos/zenpay-wordmark.png` (500×180): Z estilizado + nome, fundo azul embutido. Topo dos posts em 200×80px. Nunca menor que 160px de largura.
 - `assets/logos/zenpay-icon.jpg` (500×500): só o Z. Foto de perfil e avatar.
 - Não recolorir, esticar, recortar ou aplicar sombra.
 - Sobre fundo `brand-blue`, deixar folga de 24px para o retângulo da logo não se fundir ao fundo.
