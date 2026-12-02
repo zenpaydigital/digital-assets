@@ -13,23 +13,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Confere tokens e manifest
-        run: ./scripts/build-manifest.sh --check
-
-      - name: Gera um .zip por skill (para Customize > Skills no Claude web/desktop)
-        run: |
-          mkdir -p dist build
-          cp -R skills/* build/
-          # zenpay-brand leva os recursos dentro da própria pasta, para funcionar sem o repositório
-          cp -R brand build/zenpay-brand/
-          mkdir -p build/zenpay-brand/assets
-          cp -R assets/logos assets/fonts assets/voices build/zenpay-brand/assets/
-          rm -rf build/zenpay-brand/assets/logos/source
-          cd build
-          for d in */; do n="${d%/}"; zip -qr "../dist/$n.zip" "$n" -x "*/node_modules/*" "*/.DS_Store" "*/README.md"; done
-          cd ..
-          # pacote completo de recursos (inclui arquivos .ai)
-          zip -qr dist/zenpay-assets.zip assets brand manifest.json -x "*/.DS_Store"
+      - name: Gera os pacotes (skills, kit ChatGPT, recursos)
+        run: ./scripts/build-release.sh
 
       - name: Publica na página Releases
         uses: softprops/action-gh-release@v2

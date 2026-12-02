@@ -14,6 +14,11 @@
 - https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/templates/post-duvida.html
 - https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/templates/post-servico.html
 
+## ChatGPT (sandbox sem internet)
+- Para gerar PNG: um único arquivo, zenpay-chatgpt-kit.zip, em https://github.com/zenpaydigital/digital-assets/releases/latest (enviar uma vez a um GPT ou Projeto).
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/chatgpt/LEIA-ME.md
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/chatgpt/instrucoes-gpt.md
+
 ## Instalar
 - Com shell: curl -fsSL https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/install.sh | bash -s -- --scope global   (ou --scope project)
 - Sem shell: .zip de cada skill em https://github.com/zenpaydigital/digital-assets/releases/latest (Claude: Customize > Skills; ChatGPT: anexar ao GPT/Projeto)
@@ -50,6 +55,14 @@
 - https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/RobotoSlab/RobotoSlab-Regular.ttf
 - https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/RobotoSlab/RobotoSlab-SemiBold.ttf
 - https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/RobotoSlab/RobotoSlab-VariableFont_wght.ttf
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/ttf/JetBrainsMono-Medium.ttf
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/ttf/LICENSE-JetBrainsMono.txt
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/ttf/LICENSE-NunitoSans.txt
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/ttf/LICENSE-RobotoSlab.txt
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/ttf/NunitoSans-Regular.ttf
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/ttf/NunitoSans-SemiBold.ttf
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/ttf/RobotoSlab-Bold.ttf
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/ttf/RobotoSlab-SemiBold.ttf
 - https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/LICENSE-JetBrainsMono.txt
 - https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/LICENSE-NunitoSans.txt
 - https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/LICENSE-RobotoSlab.txt

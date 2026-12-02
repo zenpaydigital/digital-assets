@@ -12,6 +12,7 @@ Skills do Claude + recursos de marca (logos, fontes, cores, vozes) da [ZenPay](h
    > "Este é o kit de marca da ZenPay. Quer que eu já use a identidade aqui nesta conversa, ou prefere instalar as skills e os recursos na sua máquina?"
 2. **Se a resposta for usar agora** (ou se você não consegue instalar nada, como ChatGPT, Gemini ou chat web):
    siga o [**`ai-kit/README.md`**](./ai-kit/README.md). Ele traz as regras, templates prontos que abrem no navegador, logos e fontes por CDN e em texto (base64/SVG). Funciona sem download.
+   **ChatGPT**: o sandbox dele não tem internet; para entregar PNG, ele precisa do `zenpay-chatgpt-kit.zip` (um arquivo só, enviado uma vez a um GPT ou Projeto). Ver [`chatgpt/LEIA-ME.md`](./chatgpt/LEIA-ME.md).
 3. **Se a resposta for instalar**:
    - **Com shell** (Claude Code etc.): pergunte o escopo (global `~/.claude/skills` ou só este projeto `.claude/skills`) e rode
      ```bash
@@ -46,6 +47,7 @@ skills/             skills (SKILL.md) instaláveis
   zenpay-social-video/    padrões de vídeo (reels, shorts, locução)
 brand/tokens.json   fonte única de verdade: cores, fontes, espaçamentos, formatos
 assets/             logos, fonts, images, voices, audio
+chatgpt/            kit ChatGPT: renderizador PNG (Pillow), instruções do GPT, exemplo
 ai-kit/             kit em texto para qualquer IA: templates via CDN, logos e fontes em base64
 llms.txt            índice com links (para IAs sem shell)
 manifest.json       lista de recursos com checksum (conferida pelo install.sh)
@@ -56,11 +58,15 @@ scripts/            build-manifest.sh: gera ai-kit, manifest e llms.txt e valida
 ### Claude web/desktop (sem terminal)
 Baixe os `.zip` em [Releases](https://github.com/zenpaydigital/digital-assets/releases/latest) (`zenpay-brand.zip`, `zenpay-social.zip`, `zenpay-social-video.zip`) e envie cada um em **Customize > Skills**. Não use o "Download ZIP" do GitHub (cria pasta extra e a skill não é reconhecida). Requer execução de código ativada (Settings > Capabilities). O `zenpay-assets.zip` traz todos os recursos, incluindo os `.ai` editáveis.
 
+### ChatGPT
+Crie uma vez um GPT personalizado "ZenPay Social" com o `zenpay-chatgpt-kit.zip` em Conhecimento e o texto de [`chatgpt/instrucoes-gpt.md`](./chatgpt/instrucoes-gpt.md) em Instruções (passo a passo em [`chatgpt/LEIA-ME.md`](./chatgpt/LEIA-ME.md)). A equipe usa o link do GPT e recebe os PNGs prontos, sem anexar nada.
+
 ### Publicar uma versão
 ```bash
-./scripts/build-manifest.sh            # atualiza manifest.json e llms.txt
+./scripts/build-manifest.sh            # atualiza ai-kit, manifest.json e llms.txt
 git commit -am "..." && git push
-git tag v1.0.0 && git push --tags      # o workflow gera os .zip na página Releases
+git tag v1.2.0 && git push --tags      # o workflow roda scripts/build-release.sh e publica em Releases
+# sem GitHub Actions: ./scripts/build-release.sh && gh release create v1.2.0 dist/*.zip
 ```
 
 ### Gerar imagens (skill zenpay-social)

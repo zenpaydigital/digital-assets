@@ -43,6 +43,11 @@ llms() {
   echo "- $RAW/ai-kit/brand-kit.css  (fontes embutidas em base64, para sandbox sem internet)"
   files ai-kit/templates | sed "s#^#- $RAW/#"
   echo
+  echo "## ChatGPT (sandbox sem internet)"
+  echo "- Para gerar PNG: um único arquivo, zenpay-chatgpt-kit.zip, em https://github.com/zenpaydigital/digital-assets/releases/latest (enviar uma vez a um GPT ou Projeto)."
+  echo "- $RAW/chatgpt/LEIA-ME.md"
+  echo "- $RAW/chatgpt/instrucoes-gpt.md"
+  echo
   echo "## Instalar"
   echo "- Com shell: curl -fsSL $RAW/install.sh | bash -s -- --scope global   (ou --scope project)"
   echo "- Sem shell: .zip de cada skill em https://github.com/zenpaydigital/digital-assets/releases/latest (Claude: Customize > Skills; ChatGPT: anexar ao GPT/Projeto)"

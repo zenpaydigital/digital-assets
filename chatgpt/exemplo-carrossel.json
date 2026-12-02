@@ -1,0 +1,40 @@
+{
+  "nome": "bolepix",
+  "slides": [
+    {
+      "layout": "capa",
+      "selo": "Bolepix",
+      "titulo": "O boleto que também recebe por Pix.",
+      "apoio": "Uma cobrança com linha digitável e QR Code Pix, emitida pela API da ZenPay.",
+      "rodape_esq": "Deslize para ver as vantagens",
+      "seta": true
+    },
+    {
+      "layout": "claro",
+      "rotulo": "Como funciona",
+      "titulo": "Uma cobrança, dois jeitos de pagar.",
+      "cards": [
+        {"titulo": "Linha digitável", "texto": "Para quem paga pelo app do banco, internet banking ou lotérica."},
+        {"titulo": "QR Code Pix", "texto": "Para quem quer pagar na hora. Pago por um meio, o outro deixa de valer."}
+      ]
+    },
+    {
+      "layout": "escuro",
+      "rotulo": "Para quem integra",
+      "titulo": "Menos código e menos conciliação manual.",
+      "cards": [
+        {"titulo": "Uma chamada de API", "texto": "Emita o boleto registrado com QR Code Pix em uma única requisição."},
+        {"titulo": "Webhook em cada evento", "texto": "Receba o aviso de pagamento e concilie no seu sistema, sem planilha."},
+        {"titulo": "Pix liquida em D+0", "texto": "Pagou pelo QR Code, o valor entra no mesmo dia."},
+        {"titulo": "Sandbox e SDKs", "texto": "Teste em homologação e integre com exemplos prontos."}
+      ]
+    },
+    {
+      "layout": "chamada",
+      "rotulo": "API de pagamentos",
+      "titulo": "Coloque o Bolepix no seu sistema.",
+      "passos": ["Crie a conta", "Teste no sandbox", "Fale com o time para ativar"],
+      "destaque": "zenpay.com.br"
+    }
+  ]
+}

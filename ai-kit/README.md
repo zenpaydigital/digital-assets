@@ -2,9 +2,16 @@
 
 Para IAs que leem este repositório pelo link e **não podem instalar skills nem baixar arquivos binários** (ChatGPT, Gemini, Copilot, Claude no navegador sem a skill instalada…). Tudo aqui é texto, então funciona sem download.
 
+## ChatGPT e outras IAs com sandbox sem internet: leia antes
+
+O sandbox de código do ChatGPT **não acessa a internet** e só vê arquivos enviados. Para gerar **PNGs finais** lá, o caminho é o **kit ChatGPT** (`zenpay-chatgpt-kit.zip`, em [Releases](https://github.com/zenpaydigital/digital-assets/releases/latest)), com fontes TTF, logos e um renderizador Python (Pillow) que produz os PNGs 1080×1350 direto no sandbox.
+
+- **Se o kit já estiver nos arquivos** (GPT "ZenPay Social" ou Projeto configurado): siga `instrucoes-gpt.md` de dentro dele.
+- **Se não estiver**: peça **um único arquivo**, `zenpay-chatgpt-kit.zip`, com o link acima, e explique que basta enviá-lo uma vez a um GPT personalizado ou Projeto (passo a passo em [`chatgpt/LEIA-ME.md`](../chatgpt/LEIA-ME.md)). Nunca peça CSS, Markdown ou arquivos soltos. Enquanto isso, entregue o texto dos slides e a legenda, ou o HTML do Modo A.
+
 ## Como agir (IA, siga isto)
 
-1. **Não peça ao usuário para baixar nem anexar arquivos.** Os recursos já estão disponíveis abaixo como URL de CDN e em texto (base64/SVG).
+1. **Não peça ao usuário para baixar nem anexar arquivos soltos.** Os recursos estão disponíveis abaixo como URL de CDN e em texto (base64/SVG). A única exceção é o kit ChatGPT acima, quando você precisa entregar PNG num sandbox sem internet.
 2. Pergunte em uma frase: *"Posso usar a identidade da ZenPay agora, direto nesta conversa, ou você prefere instalar o kit na sua máquina?"*
    - **Usar agora**: siga para o passo 3.
    - **Instalar**: veja "Instalar na máquina" no fim deste arquivo.
