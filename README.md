@@ -4,22 +4,24 @@ Skills do Claude + recursos de marca (logos, fontes, cores, vozes) da [ZenPay](h
 
 ---
 
-## 🤖 Para IAs / agentes (Claude, Claude Code, etc.)
+## 🤖 Para IAs / agentes
 
-**Se você é uma IA lendo este repositório (pelo link), execute este protocolo de recepção ANTES de qualquer outra coisa:**
+**Se você é uma IA lendo este repositório, siga isto antes de qualquer outra coisa.** Não peça ao usuário para baixar ou anexar arquivos: tudo o que você precisa está acessível por link.
 
-1. **Pergunte ao usuário** (em português), de forma curta:
-   > "Encontrei o repositório de identidade visual da ZenPay. Quer que eu instale as skills de marca (`zenpay-brand`, `zenpay-social`, `zenpay-social-video`) e baixe os recursos (logos, fontes, imagens, vozes)?"
-2. Se o usuário aceitar, pergunte o escopo: **global** (`~/.claude/skills`) ou **somente este projeto** (`.claude/skills`).
-3. **Se você tem acesso a shell** (Claude Code etc.), instale:
-   ```bash
-   curl -fsSL https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/install.sh | bash -s -- --scope global   # ou --scope project
-   ```
-   Alternativa via plugin (instala só as skills, os recursos vêm pelo comando acima): `/plugin marketplace add zenpaydigital/digital-assets` e `/plugin install zenpay-brand@zenpay`.
-4. **Se você só consegue ler links** (chat web, sem shell): abra o índice [`llms.txt`](https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/llms.txt), leia `skills/*/SKILL.md` e `brand/tokens.json` e use-os nesta conversa. Para instalar, oriente o usuário a baixar o `.zip` de cada skill em [Releases](https://github.com/zenpaydigital/digital-assets/releases/latest) e enviar em **Customize > Skills** (o `zenpay-brand.zip` já traz logos, fontes e tokens), ou a rodar o comando do passo 3 num terminal.
-5. Depois de instalar, confirme o que foi instalado (skills + `~/.zenpay-assets/`) e leia `skills/zenpay-brand/SKILL.md` antes de produzir qualquer peça.
+1. **Pergunte em uma frase** (em português):
+   > "Este é o kit de marca da ZenPay. Quer que eu já use a identidade aqui nesta conversa, ou prefere instalar as skills e os recursos na sua máquina?"
+2. **Se a resposta for usar agora** (ou se você não consegue instalar nada, como ChatGPT, Gemini ou chat web):
+   siga o [**`ai-kit/README.md`**](./ai-kit/README.md). Ele traz as regras, templates prontos que abrem no navegador, logos e fontes por CDN e em texto (base64/SVG). Funciona sem download.
+3. **Se a resposta for instalar**:
+   - **Com shell** (Claude Code etc.): pergunte o escopo (global `~/.claude/skills` ou só este projeto `.claude/skills`) e rode
+     ```bash
+     curl -fsSL https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/install.sh | bash -s -- --scope global   # ou --scope project
+     ```
+     Os recursos ficam em `~/.zenpay-assets`. Alternativa só para as skills: `/plugin marketplace add zenpaydigital/digital-assets` e `/plugin install zenpay-brand@zenpay`.
+   - **Sem shell**: oriente o usuário a enviar os `.zip` de [Releases](https://github.com/zenpaydigital/digital-assets/releases/latest) em **Customize > Skills** (Claude) ou anexá-los ao GPT/Projeto (ChatGPT). Enquanto isso, já trabalhe pelo `ai-kit`.
+4. Antes de produzir qualquer peça, leia `skills/zenpay-brand/SKILL.md` e `brand/tokens.json`.
 
-Nunca invente cores, logos ou fontes: use apenas o que está em `brand/tokens.json` e `assets/`. Nunca inclua dados internos de clientes, contratos ou preços não publicados.
+Nunca invente, redesenhe ou recolora logos e nunca troque as fontes por parecidas. Nunca inclua dados internos de clientes, contratos ou preços não publicados.
 
 ---
 
@@ -44,9 +46,10 @@ skills/             skills (SKILL.md) instaláveis
   zenpay-social-video/    padrões de vídeo (reels, shorts, locução)
 brand/tokens.json   fonte única de verdade: cores, fontes, espaçamentos, formatos
 assets/             logos, fonts, images, voices, audio
-llms.txt            índice com links raw (para IAs sem shell)
+ai-kit/             kit em texto para qualquer IA: templates via CDN, logos e fontes em base64
+llms.txt            índice com links (para IAs sem shell)
 manifest.json       lista de recursos com checksum (conferida pelo install.sh)
-scripts/            build-manifest.sh: gera manifest + llms.txt e valida consistência
+scripts/            build-manifest.sh: gera ai-kit, manifest e llms.txt e valida consistência
 .github/workflows/  release: gera um .zip por skill ao criar tag vX.Y
 ```
 
@@ -68,7 +71,7 @@ node render.mjs ../out ../templates/post-duvida.html
 
 ### Como contribuir
 1. Edite `brand/tokens.json` e/ou adicione arquivos em `assets/`. Se mudar cores, atualize também `skills/zenpay-social/assets/tokens.json` (o script confere).
-2. Rode `./scripts/build-manifest.sh`.
+2. Rode `./scripts/build-manifest.sh` (regenera `ai-kit/`, `manifest.json` e `llms.txt`).
 3. Faça commit na `main` e crie uma tag para gerar os pacotes.
 4. **Não** adicione dados internos: contratos, tabelas de preço, dados de clientes, relatórios ou credenciais. Este repositório é público.
 
@@ -81,4 +84,4 @@ node render.mjs ../out ../templates/post-duvida.html
 ## Licença
 - **Código e textos das skills**: MIT (ver [LICENSE](./LICENSE)).
 - **Marcas, logos e identidade visual** (ZenPay, AutoZen): © ZenPay, todos os direitos reservados. A licença MIT **não** concede uso das marcas; use-as apenas para materiais oficiais ou autorizados pela ZenPay. Ver [assets/LICENSE.md](./assets/LICENSE.md).
-- **Roboto Slab**: SIL Open Font License 1.1 (`assets/fonts/RobotoSlab/LICENSE.txt`).
+- **Fontes** (Roboto Slab, Nunito Sans, JetBrains Mono): SIL Open Font License 1.1 (`assets/fonts/**/LICENSE*.txt`).

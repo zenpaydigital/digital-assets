@@ -1,0 +1,19 @@
+/* Gerado por scripts/build-ai-kit.py. Não edite à mão. */
+@font-face{font-family:'Roboto Slab';font-weight:600;font-style:normal;font-display:block;src:url(https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/roboto-slab-latin-600-normal.woff2) format('woff2');}
+@font-face{font-family:'Roboto Slab';font-weight:700;font-style:normal;font-display:block;src:url(https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/roboto-slab-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Nunito Sans';font-weight:400;font-style:normal;font-display:block;src:url(https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/nunito-sans-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Nunito Sans';font-weight:600;font-style:normal;font-display:block;src:url(https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/nunito-sans-latin-600-normal.woff2) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-weight:500;font-style:normal;font-display:block;src:url(https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/jetbrains-mono-latin-500-normal.woff2) format('woff2');}
+:root {
+  --zp-brand-blue: #0071bc;
+  --zp-brand-blue-deep: #04396a;
+  --zp-amber: #dca11d;
+  --zp-surface-50: #f4faff;
+  --zp-white: #ffffff;
+  --zp-ink-900: #1a1f2c;
+  --zp-ink-800: #1e2330;
+  --zp-ink-700: #252b36;
+  --zp-ink-600: #3f4756;
+  --zp-grey-500: #a2acbd;
+  --zp-grey-400: #c2c9d5;
+}

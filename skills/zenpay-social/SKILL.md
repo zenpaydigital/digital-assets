@@ -40,7 +40,7 @@ Valores exatos (hex, tamanhos de fonte, raios) estão em `assets/tokens.json`.
 
 ## Regras que não mudam
 
-- Logo sempre `assets/logos/zenpay-wordmark.png` no topo à esquerda, 200×80 px. Nunca recolorir, esticar, recortar ou aplicar sombra.
+- Logo sempre `assets/logos/zenpay-wordmark.png` no topo à esquerda, 200×80 px. Nunca recolorir, esticar, recortar ou aplicar sombra. Sem a pasta local, use `https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/zenpay/zenpay-logo-horizontal.png` (mesmo arquivo) ou os templates de `ai-kit/templates/` do repositório; nunca recrie o logo.
 - Títulos em Roboto Slab 700, textos em Nunito Sans, código em JetBrains Mono.
 - `grey-500` só sobre fundo escuro. Texto sobre `amber` ou `grey-400` usa `ink-900`.
 - Trecho de API ou código é sempre marcado "Exemplo ilustrativo".

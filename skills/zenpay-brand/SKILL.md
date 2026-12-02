@@ -12,9 +12,10 @@ description: Identidade visual e de voz da ZenPay (e do produto AutoZen): logos,
 | `./brand/tokens.json` e `./assets/` **dentro desta pasta da skill** | Skill instalada pelo `.zip` da página Releases |
 | `~/.zenpay-assets/brand/tokens.json` e `~/.zenpay-assets/assets/` | Instalado pelo `install.sh` |
 | `brand/tokens.json` e `assets/` na raiz do repositório | Trabalhando dentro do clone de `zenpaydigital/digital-assets` |
-| `https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/<caminho>` | Nada local (ex.: chat sem shell); índice em `.../main/llms.txt` |
+| `https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/<caminho>` | Nada local (chat sem shell, outras IAs). Para HTML que o usuário abre no navegador |
+| `ai-kit/` do repositório (logos e fontes em base64, templates prontos) | Sandbox sem internet, ou nenhuma das opções acima. Ver `ai-kit/README.md` |
 
-Se nada local existir e houver shell, ofereça instalar:
+Se nada local existir, **não peça ao usuário para baixar ou anexar arquivos**: use o CDN ou o `ai-kit`. Se houver shell e o usuário quiser instalar:
 `curl -fsSL https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/install.sh | bash -s -- --scope global`
 
 Os caminhos citados abaixo (`brand/…`, `assets/…`) são relativos à raiz encontrada acima.

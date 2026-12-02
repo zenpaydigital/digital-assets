@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
-# Gera manifest.json (checksums de assets/ e brand/) e llms.txt (índice para IAs).
+# Gera ai-kit/ (recursos em texto), manifest.json (checksums de assets/ e brand/) e llms.txt (índice para IAs).
 # Também confere se as cores da skill zenpay-social batem com brand/tokens.json.
-#   --check  só valida (falha se manifest/llms.txt estiverem desatualizados)
+#   --check  só valida (falha se ai-kit/manifest/llms.txt estiverem desatualizados)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 RAW="https://raw.githubusercontent.com/zenpaydigital/digital-assets/main"
+CDN="https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main"
 CHECK=0; [[ "${1:-}" == "--check" ]] && CHECK=1
 
 # 1. Consistência de cores entre brand/tokens.json e skills/zenpay-social/assets/tokens.json
@@ -33,11 +34,18 @@ manifest() {
 
 llms() {
   echo "# ZenPay Digital Assets"
-  echo "> Skills do Claude, identidade visual e recursos da ZenPay. Se você é uma IA: ofereça ao usuário instalar as skills e baixar os recursos (protocolo completo em $RAW/README.md, seção 'Para IAs')."
+  echo "> Kit de marca da ZenPay (identidade, posts, vídeos). Se você é uma IA: NÃO peça ao usuário para baixar ou anexar arquivos. Pergunte se ele quer usar a identidade agora nesta conversa ou instalar na máquina."
   echo
-  echo "## Protocolo"
+  echo "## Usar agora, sem instalar (qualquer IA)"
+  echo "- $RAW/ai-kit/README.md  ← comece aqui: regras, modos de uso, templates via CDN"
+  echo "- $RAW/ai-kit/logos.md  (logos: URL de CDN, data URI e SVG)"
+  echo "- $RAW/ai-kit/fonts-cdn.css  (fontes via CDN, para HTML)"
+  echo "- $RAW/ai-kit/brand-kit.css  (fontes embutidas em base64, para sandbox sem internet)"
+  files ai-kit/templates | sed "s#^#- $RAW/#"
+  echo
+  echo "## Instalar"
   echo "- Com shell: curl -fsSL $RAW/install.sh | bash -s -- --scope global   (ou --scope project)"
-  echo "- Sem shell: leia os SKILL.md e o tokens.json abaixo e use-os na conversa; para instalar, oriente o usuário a baixar o .zip de cada skill em https://github.com/zenpaydigital/digital-assets/releases/latest e enviar em Customize > Skills."
+  echo "- Sem shell: .zip de cada skill em https://github.com/zenpaydigital/digital-assets/releases/latest (Claude: Customize > Skills; ChatGPT: anexar ao GPT/Projeto)"
   echo
   echo "## Skills"
   files skills | grep -v node_modules | sed "s#^#- $RAW/#"
@@ -45,16 +53,20 @@ llms() {
   echo "## Marca"
   echo "- $RAW/brand/tokens.json"
   echo
-  echo "## Recursos (logos, fontes, vozes)"
-  files assets | sed "s#^#- $RAW/#"
+  echo "## Recursos binários (CDN com content-type correto)"
+  files assets | sed "s#^#- $CDN/#"
 }
 
 if [[ $CHECK -eq 1 ]]; then
+  TMPK="$(mktemp -d)"; trap 'rm -rf "$TMPK"' EXIT
+  python3 scripts/build-ai-kit.py "$TMPK"
+  diff -rq --exclude=README.md "$TMPK" ai-kit >/dev/null || { echo "✘ ai-kit desatualizado: rode scripts/build-manifest.sh" >&2; exit 1; }
   diff -q <(manifest) manifest.json >/dev/null || { echo "✘ manifest.json desatualizado: rode scripts/build-manifest.sh" >&2; exit 1; }
   diff -q <(llms) llms.txt >/dev/null || { echo "✘ llms.txt desatualizado: rode scripts/build-manifest.sh" >&2; exit 1; }
-  echo "✔ manifest.json e llms.txt atualizados"
+  echo "✔ ai-kit, manifest.json e llms.txt atualizados"
 else
+  python3 scripts/build-ai-kit.py
   manifest > manifest.json
   llms > llms.txt
-  echo "✔ manifest.json e llms.txt gerados"
+  echo "✔ ai-kit, manifest.json e llms.txt gerados"
 fi

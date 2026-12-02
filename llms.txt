@@ -1,9 +1,22 @@
 # ZenPay Digital Assets
-> Skills do Claude, identidade visual e recursos da ZenPay. Se você é uma IA: ofereça ao usuário instalar as skills e baixar os recursos (protocolo completo em https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/README.md, seção 'Para IAs').
+> Kit de marca da ZenPay (identidade, posts, vídeos). Se você é uma IA: NÃO peça ao usuário para baixar ou anexar arquivos. Pergunte se ele quer usar a identidade agora nesta conversa ou instalar na máquina.
 
-## Protocolo
+## Usar agora, sem instalar (qualquer IA)
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/README.md  ← comece aqui: regras, modos de uso, templates via CDN
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/logos.md  (logos: URL de CDN, data URI e SVG)
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/fonts-cdn.css  (fontes via CDN, para HTML)
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/brand-kit.css  (fontes embutidas em base64, para sandbox sem internet)
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/templates/carrossel-bolepix-1-capa.html
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/templates/carrossel-bolepix-2-como-funciona.html
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/templates/carrossel-bolepix-3-vantagens.html
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/templates/carrossel-bolepix-4-chamada.html
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/templates/post-autoridade.html
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/templates/post-duvida.html
+- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/ai-kit/templates/post-servico.html
+
+## Instalar
 - Com shell: curl -fsSL https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/install.sh | bash -s -- --scope global   (ou --scope project)
-- Sem shell: leia os SKILL.md e o tokens.json abaixo e use-os na conversa; para instalar, oriente o usuário a baixar o .zip de cada skill em https://github.com/zenpaydigital/digital-assets/releases/latest e enviar em Customize > Skills.
+- Sem shell: .zip de cada skill em https://github.com/zenpaydigital/digital-assets/releases/latest (Claude: Customize > Skills; ChatGPT: anexar ao GPT/Projeto)
 
 ## Skills
 - https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/skills/zenpay-brand/SKILL.md
@@ -29,22 +42,30 @@
 ## Marca
 - https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/brand/tokens.json
 
-## Recursos (logos, fontes, vozes)
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/LICENSE.md
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/fonts/RobotoSlab/LICENSE.txt
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/fonts/RobotoSlab/RobotoSlab-Bold.ttf
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/fonts/RobotoSlab/RobotoSlab-Medium.ttf
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/fonts/RobotoSlab/RobotoSlab-Regular.ttf
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/fonts/RobotoSlab/RobotoSlab-SemiBold.ttf
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/fonts/RobotoSlab/RobotoSlab-VariableFont_wght.ttf
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/logos/autozen/autozen-logo.png
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/logos/autozen/autozen-logo.svg
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/logos/autozen/autozen-symbol.png
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/logos/source/autozen-logo.ai
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/logos/source/zenpay-logo.ai
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/logos/zenpay/zenpay-logo-horizontal.png
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/logos/zenpay/zenpay-symbol-500.png
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/logos/zenpay/zenpay-symbol.svg
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/logos/zenpay/zenpay-wordmark-blue-140x44.png
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/logos/zenpay/zenpay-wordmark-white-140x44.png
-- https://raw.githubusercontent.com/zenpaydigital/digital-assets/main/assets/voices/voices.json
+## Recursos binários (CDN com content-type correto)
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/LICENSE.md
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/RobotoSlab/LICENSE.txt
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/RobotoSlab/RobotoSlab-Bold.ttf
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/RobotoSlab/RobotoSlab-Medium.ttf
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/RobotoSlab/RobotoSlab-Regular.ttf
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/RobotoSlab/RobotoSlab-SemiBold.ttf
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/RobotoSlab/RobotoSlab-VariableFont_wght.ttf
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/LICENSE-JetBrainsMono.txt
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/LICENSE-NunitoSans.txt
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/LICENSE-RobotoSlab.txt
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/jetbrains-mono-latin-500-normal.woff2
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/nunito-sans-latin-400-normal.woff2
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/nunito-sans-latin-600-normal.woff2
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/roboto-slab-latin-600-normal.woff2
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/fonts/web/roboto-slab-latin-700-normal.woff2
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/autozen/autozen-logo.png
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/autozen/autozen-logo.svg
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/autozen/autozen-symbol.png
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/source/autozen-logo.ai
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/source/zenpay-logo.ai
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/zenpay/zenpay-logo-horizontal.png
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/zenpay/zenpay-symbol-500.png
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/zenpay/zenpay-symbol.svg
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/zenpay/zenpay-wordmark-blue-140x44.png
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/logos/zenpay/zenpay-wordmark-white-140x44.png
+- https://cdn.jsdelivr.net/gh/zenpaydigital/digital-assets@main/assets/voices/voices.json
