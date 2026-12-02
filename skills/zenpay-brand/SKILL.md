@@ -31,6 +31,7 @@ Os caminhos citados abaixo (`brand/…`, `assets/…`) são relativos à raiz en
   - `zenpay-wordmark-blue-140x44.png` / `-white-140x44.png`: só em tamanhos pequenos (assinaturas, rodapés).
   - `zenpay-symbol.svg`: símbolo "Z" para avatar e ícone.
   - Nunca recolorir, esticar, recortar, rotacionar ou aplicar sombra. Largura mínima 160px.
+  - **Nunca use gerador de imagem** (DALL·E, gpt-image, Imagen, Midjourney etc.) para a peça ou o logo: ele redesenha a marca. Sem o arquivo original no ambiente, não gere imagem; entregue texto e HTML.
 - **Logo AutoZen** (`assets/logos/autozen/`): apenas em peças do produto AutoZen (sistema para proteção veicular). Não misturar com a assinatura ZenPay como se fossem a mesma marca.
 - **Cores**: azul `#0071bc` domina; acento âmbar `#dca11d`; fundo claro `#f4faff`; texto `#3f4756`. Contraste mínimo WCAG AA. `grey-500` (`#a2acbd`) só sobre fundo escuro; texto sobre âmbar usa `ink-900`.
 - **Fontes**: Roboto Slab 700 (títulos), Nunito Sans (texto), JetBrains Mono (código). As três são Google Fonts gratuitas; Roboto Slab está em `assets/fonts/`.

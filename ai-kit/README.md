@@ -4,6 +4,8 @@ Para IAs que leem este repositório pelo link e **não podem instalar skills nem
 
 ## ChatGPT e outras IAs com sandbox sem internet: leia antes
 
+> ⛔ No ChatGPT, **não use a geração de imagens** para posts da ZenPay. Ela redesenha o logo e as fontes. Só o renderizador do kit produz a peça correta.
+
 O sandbox de código do ChatGPT **não acessa a internet** e só vê arquivos enviados. Para gerar **PNGs finais** lá, o caminho é o **kit ChatGPT** (`zenpay-chatgpt-kit.zip`, em [Releases](https://github.com/zenpaydigital/digital-assets/releases/latest)), com fontes TTF, logos e um renderizador Python (Pillow) que produz os PNGs 1080×1350 direto no sandbox.
 
 - **Se o kit já estiver nos arquivos** (GPT "ZenPay Social" ou Projeto configurado): siga `instrucoes-gpt.md` de dentro dele.
@@ -37,6 +39,8 @@ O sandbox de código do ChatGPT **não acessa a internet** e só vê arquivos en
 Roteiros, legendas, calendário de conteúdo e copy podem ser feitos só com as regras do passo 3.
 
 ## Regras que não mudam
+- **Proibido usar gerador de imagem** (DALL·E, gpt-image, Imagen, Midjourney, Firefly etc.) para criar a peça, o fundo ou o logo: ele sempre redesenha a marca. Peças da ZenPay só saem de forma programática (templates HTML ou `render_post.py`) com os arquivos originais.
+- Se não conseguir colocar o logo original no ambiente de renderização, **pare antes de gerar imagem**: entregue texto, legenda e HTML (Modo A) e indique o `zenpay-chatgpt-kit.zip`.
 - Nunca recriar, redesenhar ou recolorir logos. Use os arquivos acima.
 - Nunca trocar as fontes por "parecidas". Sem a fonte oficial, entregue HTML (Modo A).
 - Sem números, prazos, preços ou depoimentos que a equipe não confirmou.

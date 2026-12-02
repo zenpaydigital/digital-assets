@@ -22,6 +22,10 @@ Skills do Claude + recursos de marca (logos, fontes, cores, vozes) da [ZenPay](h
    - **Sem shell**: oriente o usuário a enviar os `.zip` de [Releases](https://github.com/zenpaydigital/digital-assets/releases/latest) em **Customize > Skills** (Claude) ou anexá-los ao GPT/Projeto (ChatGPT). Enquanto isso, já trabalhe pelo `ai-kit`.
 4. Antes de produzir qualquer peça, leia `skills/zenpay-brand/SKILL.md` e `brand/tokens.json`.
 
+**Proibido usar gerador de imagem** (DALL·E, gpt-image, Imagen, Midjourney, Firefly etc.) para criar a peça, o fundo ou o logo: ele sempre redesenha a marca. Peças da ZenPay só saem de forma programática (templates HTML ou `render_post.py`) com os arquivos originais.
+
+**Sem acesso aos arquivos originais, não gere imagem**: entregue o texto dos slides, a legenda e o HTML do template, e indique o kit certo (`ai-kit` ou `zenpay-chatgpt-kit.zip`).
+
 Nunca invente, redesenhe ou recolora logos e nunca troque as fontes por parecidas. Nunca inclua dados internos de clientes, contratos ou preços não publicados.
 
 ---

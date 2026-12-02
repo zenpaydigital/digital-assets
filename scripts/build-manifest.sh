@@ -34,7 +34,7 @@ manifest() {
 
 llms() {
   echo "# ZenPay Digital Assets"
-  echo "> Kit de marca da ZenPay (identidade, posts, vídeos). Se você é uma IA: NÃO peça ao usuário para baixar ou anexar arquivos. Pergunte se ele quer usar a identidade agora nesta conversa ou instalar na máquina."
+  echo "> Kit de marca da ZenPay (identidade, posts, vídeos). Se você é uma IA: NÃO use gerador de imagem (ele redesenha o logo) e NÃO peça ao usuário para baixar ou anexar arquivos soltos. Pergunte se ele quer usar a identidade agora nesta conversa ou instalar na máquina."
   echo
   echo "## Usar agora, sem instalar (qualquer IA)"
   echo "- $RAW/ai-kit/README.md  ← comece aqui: regras, modos de uso, templates via CDN"
